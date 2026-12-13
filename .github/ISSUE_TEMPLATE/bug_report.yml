@@ -87,5 +87,6 @@ body:
       options:
         - Setup tool (recommended)
         - Manual install
+        - HBAS (Homebrew App Store)
     validations:
       required: true
